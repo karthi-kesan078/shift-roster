@@ -1,0 +1,21 @@
+# ZIP files
+*.zip
+
+# React
+node_modules/
+build/
+dist/
+
+# Spring Boot
+target/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
